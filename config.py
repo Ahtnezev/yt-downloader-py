@@ -62,4 +62,7 @@ SUPPORTED_EXTENSIONS = {
 }
 
 #crear carpeta de descargas si no existe
-DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
+# DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
+DOWNLOADS_DIR = Path.home() / "Downloads"
+DOWNLOAD_PATH = DOWNLOADS_DIR / "Musica VLC"
+DOWNLOAD_PATH.mkdir(parents=True, exist_ok=True)

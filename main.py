@@ -10,8 +10,10 @@ from services.youtube_service import YouTubeService
 # -of default=noprint_wrappers=1 \
 # "downloads/Mi canción.mp3"
 
+from config import DOWNLOAD_PATH
+
 def main():
-    service = YouTubeService("downloads")
+    service = YouTubeService(DOWNLOAD_PATH)
 
     url = input("Ingresa la URL de YouTube: ").strip()
 

@@ -23,7 +23,7 @@ from mutagen.id3 import (
 
 class YouTubeService:
 
-    def __init__(self, download_path="downloads"):
+    def __init__(self, download_path):
         self.download_path = Path(download_path)
         self.download_path.mkdir(parents=True, exist_ok=True)
 
