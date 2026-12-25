@@ -1,0 +1,65 @@
+from pathlib import Path
+
+#directorio raiz del proyecto
+BASE_DIR = Path(__file__).resolve().parent
+
+#directorio donde se guardaran los archivos
+DOWNLOAD_DIR = BASE_DIR / "downloads"
+
+#ejecutables
+FFMPEG_BIN = "ffmpeg"
+FFPROBE_BIN = "ffprobe"
+
+#formatos de salida
+AUDIO_FORMATS = {
+    "1": "mp3",
+    "2": "m4a",
+    "3": "wav",
+    "4": "opus",
+    "5": "flac",
+}
+
+VIDEO_FORMATS = {
+    "1": "mp4",
+    "2": "mkv",
+    "3": "webm",
+}
+
+#calidad de audio en kbps
+AUDIO_QUALITIES = {
+    "1": 128,
+    "2": 192,
+    "3": 256,
+    "4": 320,
+}
+
+DEFAULT_AUDIO_BITRATE = 320
+
+#altura maxima para limitar resolucion
+VIDEO_QUALITIES = {
+    "1": 360,
+    "2": 480,
+    "3": 720,
+    "4": 1080,
+    "5": 1440,
+    "6": 2160,
+}
+
+#extensiones locales admitidas
+SUPPORTED_EXTENSIONS = {
+    ".mp4",
+    ".mkv",
+    ".webm",
+    ".mov",
+    ".avi",
+    ".mp3",
+    ".m4a",
+    ".wav",
+    ".flac",
+    ".ogg",
+    ".opus",
+    ".m3u8",
+}
+
+#crear carpeta de descargas si no existe
+DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)

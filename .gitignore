@@ -1,0 +1,57 @@
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# =========================
+# IDE / Editores
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Descargas
+# =========================
+downloads/
+*.mp3
+*.mp4
+*.webm
+*.webp
+*.m4a
+
+# =========================
+# PyInstaller
+# =========================
+build/
+dist/
+*.spec
+
+# =========================
+# Logs y temporales
+# =========================
+*.log
+*.tmp
+
+# =========================
+# Variables de entorno
+# =========================
+.env
+.env.*
+!.env.example

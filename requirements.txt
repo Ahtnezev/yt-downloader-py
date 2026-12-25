@@ -1,0 +1,5 @@
+# Se requiere FFmpeg y FFprobe instalados en el sistema.
+
+yt-dlp
+mutagen
+Pillow
