@@ -107,12 +107,31 @@ class YouTubeService:
             ),
             "noplaylist": True,
             "quiet": False,
+
+            # Convertir a H.264 + AAC para QuickTime
+            "postprocessors": [
+                {
+                    "key": "FFmpegVideoConvertor",
+                    "preferedformat": "mp4",
+                }
+            ],
+            "postprocessor_args": {
+                "videoconvertor": [
+                    "-c:v", "libx264",
+                    "-preset", "medium",
+                    "-crf", "23",
+                    "-c:a", "aac",
+                    "-b:a", "192k",
+                    "-movflags", "+faststart",
+                ]
+            },
         }
 
         with yt_dlp.YoutubeDL(options) as ydl:
             ydl.download([url])
 
         print("\nVideo descargado correctamente.")
+
 
     # ==========================================
     # DESCARGAR AUDIO MP3
